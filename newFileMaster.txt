@@ -1,1 +1,24 @@
 Master Branch
+
+# Log on to NetScaler using SSH session or serial console.
+
+Go to shell prompt and run the command: 
+ns# pb_policy -o abort
+
+Do ps and kill any of the NSPPE with the PID.
+Run the following command to obtain the PID:
+
+
+ps -aux | grep -i ppe
+
+Use kill -6 command with which the device restarts and dumps the core file for all the PEs.
+kill -6 PID#
+
+
+
+Set the default pitboss policy after the system comes back up:
+
+pb_policy -d
+
+CHG1732286 New EVW Active Passive GSLB configuration
+ 
